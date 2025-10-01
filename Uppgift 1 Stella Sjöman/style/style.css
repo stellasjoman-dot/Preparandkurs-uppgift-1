@@ -1,0 +1,46 @@
+img {   
+    width: 400px;
+    height: 300px;
+    border-radius:15px;
+    margin-left: 130px;
+    border-color: red;
+    padding: 15px;
+    border-style: dashed;
+    
+    
+}
+
+body {
+    background-color: rgba(214, 113, 148, 0.628);
+}
+
+h1 {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 60px;
+    margin-left: 30px;
+}
+
+h2 {
+    font-size: 45px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 30px;
+}
+
+h3 {
+    margin-left: 30px;
+}
+
+p {
+    font-size: 20px;
+    margin-left: 30px;
+}
+
+figcaption {
+    font-size: 20px;
+    margin-left: 130px;
+    
+}
+input {
+    margin-left: 30px;
+}
+
